@@ -62,7 +62,7 @@ resources:
 team:
   - image_path: https://github.com/sgdc3.png
     excerpt: |-
-      ### sgdc3 (aka Gabrielle C.)
+      ### sgdc3 (aka Gabriele C.)
       
       Administrator
     btn_label: Visit GitHub
