@@ -86,27 +86,6 @@
     }
 }
 
-/* FAQ */
-details {
-    margin-bottom: 0.75em;
-    padding: 0.75em 1em;
-    border: 1px solid $border-color;
-    border-radius: $border-radius;
-
-    summary {
-        cursor: pointer;
-        font-weight: bold;
-    }
-
-    &[open] summary {
-        margin-bottom: 0.5em;
-    }
-
-    p:last-child {
-        margin-bottom: 0;
-    }
-}
-
 /* Footer: two centred lines */
 .page__footer footer {
     text-align: center;

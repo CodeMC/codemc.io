@@ -30,8 +30,8 @@ itself, so your browser makes no requests to third parties.
 ## Documentation: docs.codemc.io
 
 No cookies. The documentation's scripts may keep small display choices in your browser's local
-storage; nothing is sent to us or to third parties. All files, including fonts, scripts and the search
-index, are served by docs.codemc.io itself.
+storage; nothing is sent to us or to third parties. All files, including fonts and scripts, are
+served by docs.codemc.io itself.
 
 ## Jenkins: ci.codemc.io
 

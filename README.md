@@ -2,7 +2,7 @@
 
 This is the repository for the CodeMC website, [codemc.io](https://codemc.io). The website is built using [Jekyll](https://jekyllrb.com/), a static site generator, with the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme. The website is hosted on Cloudflare Pages.
 
-The documentation, [docs.codemc.io](https://docs.codemc.io), lives in [CodeMC/Documentation](https://github.com/CodeMC/Documentation) (MkDocs). Its header and footer have the same links as this site's navbar (`_data/navigation.yml`) and footer (`_includes/footer.html`): keep them in sync.
+The documentation, [docs.codemc.io](https://docs.codemc.io), lives in [CodeMC/Documentation](https://github.com/CodeMC/Documentation) (MkDocs). Its footer has the same links as this site's footer (`_includes/footer.html`): keep them in sync.
 
 ## Setup
 

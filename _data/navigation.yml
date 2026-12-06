@@ -1,5 +1,4 @@
-# Navbar: absolute URLs, so they also work on the other pages. docs.codemc.io (CodeMC/Documentation,
-# mkdocs.yml extra.site_nav) shows the same links: keep them in sync.
+# Navbar: absolute URLs, so they also work on the other pages.
 main:
   - title: Getting Started
     url: https://codemc.io/#getting-started

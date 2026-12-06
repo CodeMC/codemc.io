@@ -149,56 +149,6 @@ CodeMC is free thanks to its volunteers and to the sponsor that hosts our server
   <a href="https://lowhosting.org/?r=6" rel="noopener sponsored"><img src="/assets/sponsors/lowhosting.png" alt="LowHosting" width="240"></a>
 </div>
 
-## FAQ
-
-<details markdown="1">
-<summary>Who can join CodeMC?</summary>
-
-Maintainers of actively maintained open-source projects that meet our
-[usage guidelines](https://docs.codemc.io/usage-guidelines/). We focus on Minecraft-related projects,
-but [other projects are welcome too](https://docs.codemc.io/faq/non-mc-projects/).
-Apply on our [Discord server](https://discord.gg/AGcFMu6).
-</details>
-
-<details markdown="1">
-<summary>How much does it cost?</summary>
-
-Nothing. CodeMC is run by volunteers, and our servers are sponsored.
-</details>
-
-<details markdown="1">
-<summary>Can private or closed-source projects use CodeMC?</summary>
-
-No. CodeMC is for open-source projects only, and build logs and artifacts are public.
-</details>
-
-<details markdown="1">
-<summary>Do I need an account to download artifacts?</summary>
-
-No. Anyone can download from the Maven repository, as shown in [Using our repository](#using-our-repository).
-</details>
-
-<details markdown="1">
-<summary>How do I deploy my project to the repository?</summary>
-
-Your Jenkins folder comes with the credentials already set up: follow the
-[deploy guide](https://docs.codemc.io/services/repository/deploy/) to configure Maven or Gradle.
-</details>
-
-<details markdown="1">
-<summary>Where do I find Spigot/NMS artifacts?</summary>
-
-In `https://repo.codemc.io/repository/nms/`. See
-[using the NMS repository](https://docs.codemc.io/faq/using-nms-repository/).
-</details>
-
-<details markdown="1">
-<summary>Do the old Nexus URLs still work?</summary>
-
-Yes. Our repository moved from Nexus to Reposilite in December 2026, and every
-`https://repo.codemc.io/repository/...` URL keeps working, for downloads and deploys.
-</details>
-
 ## Meet the Team
 CodeMC is run by a team of people with experience in many different fields.
 Below you can find some of our most important staff members.
