@@ -2,7 +2,7 @@
 title: Privacy Policy
 permalink: /privacy/
 layout: single
-classes: wide
+classes: wide legal
 toc: true
 toc_label: Contents
 toc_sticky: true

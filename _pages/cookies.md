@@ -2,7 +2,7 @@
 title: Cookie Policy
 permalink: /cookies/
 layout: single
-classes: wide
+classes: wide legal
 toc: true
 toc_label: Contents
 toc_sticky: true
@@ -29,9 +29,9 @@ itself, so your browser makes no requests to third parties.
 
 ## Documentation: docs.codemc.io
 
-No cookies. Your browser's local and session storage keep small display choices, such as having
-closed the notice that links to this policy. Fonts and scripts are served by docs.codemc.io itself,
-and the documentation makes no requests to third parties.
+No cookies. Your browser's local and session storage may keep small display choices, such as the
+selected tabs. Fonts and scripts are served by docs.codemc.io itself, and the documentation makes no
+requests to third parties.
 
 ## Jenkins: ci.codemc.io
 
