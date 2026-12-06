@@ -1,12 +1,13 @@
 title: CodeMC
 description: >
-  The static site for CodeMC, a public CI service provider for open-source Minecraft projects.
+  CodeMC provides free Jenkins CI and Maven repository hosting for open-source projects,
+  focused on Minecraft.
 logo: "/assets/logo.png"
 
 baseurl: ""
 url: "https://codemc.io"
 github_username: CodeMC
-repository: CodeMC/codemc.github.io
+repository: CodeMC/codemc.io
 
 markdown: kramdown
 
@@ -16,6 +17,7 @@ search: false
 
 plugins:
   - jekyll-include-cache
+  - jekyll-sitemap
 
 minimal_mistakes_skin: "dark"
 
@@ -36,6 +38,14 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: https://github.com/CodeMC
+    - label: "Documentation"
+      icon: "fas fa-fw fa-book"
+      url: https://docs.codemc.io
 
 atom_feed:
   hide: true
+
+exclude:
+  - README.md
+  - LICENSE
+  - renovate.json

@@ -3,12 +3,6 @@ This TXT file contains the source location and licenses of the image files locat
 CodeMC does not claim any ownership of the images or any other intellectual properties of the listed companies/groups.
 We do not guarantee the accuracy of the provided licenses/copyright notices. Should one or multiple be incorrect, report them to us on GitHub (https://github.com/CodeMC/codemc.io)
 
-============================== Sonatype Nexus Logo ==============================
-
-Source: https://www.sonatype.com/company/press-kit
-
-Copyright (c) Sonatype Inc. All Rights Reserved.
-
 ============================== GitHub Logo ==============================
 
 Source: https://simpleicons.org/?q=github
@@ -26,6 +20,10 @@ Creative Commons Attribution-Sharealike 3.0 Unported (https://creativecommons.or
 Source: https://simpleicons.org/?q=discord
 
 Copyright (c) Discord Inc. All Rights Reserved.
+
+============================== Package Icon ==============================
+
+package.png: drawn for this website by the CodeMC team. Public domain (CC0 1.0).
 
 ============================== Book Icon ==============================
 

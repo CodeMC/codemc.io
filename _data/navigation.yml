@@ -3,5 +3,9 @@ main:
     url: '#getting-started'
   - title: Resources
     url: '#resources'
+  - title: Using our repository
+    url: '#using-our-repository'
   - title: Meet the Team
     url: '#meet-the-team'
+  - title: Docs
+    url: https://docs.codemc.io
