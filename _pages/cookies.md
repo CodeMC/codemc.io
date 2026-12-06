@@ -29,9 +29,9 @@ itself, so your browser makes no requests to third parties.
 
 ## Documentation: docs.codemc.io
 
-No cookies. Your browser's local and session storage may keep small display choices, such as the
-selected tabs. Fonts and scripts are served by docs.codemc.io itself, and the documentation makes no
-requests to third parties.
+No cookies. The documentation's scripts may keep small display choices in your browser's local
+storage; nothing is sent to us or to third parties. All files, including fonts, scripts and the search
+index, are served by docs.codemc.io itself.
 
 ## Jenkins: ci.codemc.io
 

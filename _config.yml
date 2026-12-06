@@ -3,6 +3,7 @@ description: >
   CodeMC provides free Jenkins CI and Maven repository hosting for open-source projects,
   focused on Minecraft.
 logo: "/assets/logo.png"
+og_image: "/assets/logo.png"
 
 baseurl: ""
 url: "https://codemc.io"

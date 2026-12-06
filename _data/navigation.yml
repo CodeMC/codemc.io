@@ -1,4 +1,5 @@
-# Navbar shared by codemc.io and docs.codemc.io: absolute URLs, so they work on both sites.
+# Navbar: absolute URLs, so they also work on the other pages. docs.codemc.io (CodeMC/Documentation,
+# mkdocs.yml extra.site_nav) shows the same links: keep them in sync.
 main:
   - title: Getting Started
     url: https://codemc.io/#getting-started
@@ -11,53 +12,3 @@ main:
   - title: Docs
     url: https://docs.codemc.io/
 
-# Sidebar of docs.codemc.io.
-docs:
-  - title: Getting started
-    children:
-      - title: Welcome
-        url: /
-      - title: Usage Guidelines
-        url: /usage-guidelines/
-      - title: Services
-        url: /services/
-  - title: FAQ
-    children:
-      - title: Overview
-        url: /faq/
-      - title: Adding your project
-        url: /faq/adding-your-project/
-      - title: Non-Minecraft projects
-        url: /faq/non-mc-projects/
-      - title: Can't access folders
-        url: /faq/cannot-access-folders/
-      - title: Using the NMS repository
-        url: /faq/using-nms-repository/
-      - title: Building with JDK 8/17
-        url: /faq/build-jdk-8-project/
-  - title: Jenkins CI
-    children:
-      - title: Overview
-        url: /services/ci/
-      - title: Gradle job
-        url: /services/ci/setups/gradle-job/
-      - title: Maven job
-        url: /services/ci/setups/maven-job/
-  - title: Git integrations
-    children:
-      - title: Overview
-        url: /services/ci/integrations/
-      - title: GitHub
-        url: /services/ci/integrations/setup-github/
-      - title: GitLab
-        url: /services/ci/integrations/setup-gitlab/
-      - title: Gitea / Forgejo
-        url: /services/ci/integrations/setup-gitea/
-      - title: BitBucket
-        url: /services/ci/integrations/setup-bitbucket/
-  - title: Maven repository
-    children:
-      - title: Overview
-        url: /services/repository/
-      - title: Deploying
-        url: /services/repository/deploy/
