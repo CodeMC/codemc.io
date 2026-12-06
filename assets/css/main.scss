@@ -155,3 +155,9 @@
     margin-inline: auto;
     padding-inline: 1em;
 }
+
+/* Lower navbar (the documentation's header has the same height) */
+.masthead__inner-wrap {
+    padding-top: 0.4em;
+    padding-bottom: 0.4em;
+}
