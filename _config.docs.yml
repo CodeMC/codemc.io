@@ -1,0 +1,39 @@
+# docs.codemc.io: the documentation, built from the same sources as codemc.io.
+#   bundle exec jekyll build --config _config.yml,_config.docs.yml
+# Only what differs from _config.yml is here; lists (include, defaults) replace those of
+# _config.yml.
+
+title: CodeMC Docs
+description: >
+  How to use CodeMC: Jenkins jobs, Git integrations and deploying to the Maven repository.
+url: "https://docs.codemc.io"
+
+# Not the codemc.io pages (_pages); Cloudflare's redirects of the old pages.
+include: ["_redirects"]
+
+search: true
+search_full_content: true
+
+collections:
+  docs:
+    output: true
+    permalink: /:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: docs
+    values:
+      layout: single
+      classes: docs
+      author_profile: false
+      share: false
+      read_time: false
+      sidebar:
+        nav: docs
+      toc_label: On this page
+      toc_icon: list
+      toc_sticky: true
+
+after_footer_scripts:
+  - /assets/js/tabs.js

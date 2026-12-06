@@ -1,0 +1,15 @@
+# Cloudflare Pages redirects of docs.codemc.io: pages of the old documentation.
+/jenkins                       /services/                               301
+/jenkins/                      /services/                               301
+/jenkins/deploy                /services/repository/deploy/             301
+/jenkins/deploy/               /services/repository/deploy/             301
+/jenkins/github-integration    /services/ci/integrations/setup-github/  301
+/jenkins/github-integration/   /services/ci/integrations/setup-github/  301
+/jenkins/gradle                /services/ci/setups/gradle-job/          301
+/jenkins/gradle/               /services/ci/setups/gradle-job/          301
+/jenkins/maven                 /services/ci/setups/maven-job/           301
+/jenkins/maven/                /services/ci/setups/maven-job/           301
+/services/nexus                /services/repository/                    301
+/services/nexus/               /services/repository/                    301
+/services/nexus/deploy         /services/repository/deploy/             301
+/services/nexus/deploy/        /services/repository/deploy/             301

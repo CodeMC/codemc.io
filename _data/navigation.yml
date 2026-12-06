@@ -1,11 +1,63 @@
+# Navbar shared by codemc.io and docs.codemc.io: absolute URLs, so they work on both sites.
 main:
   - title: Getting Started
-    url: '#getting-started'
+    url: https://codemc.io/#getting-started
   - title: Resources
-    url: '#resources'
+    url: https://codemc.io/#resources
   - title: Using our repository
-    url: '#using-our-repository'
+    url: https://codemc.io/#using-our-repository
   - title: Meet the Team
-    url: '#meet-the-team'
+    url: https://codemc.io/#meet-the-team
   - title: Docs
-    url: https://docs.codemc.io
+    url: https://docs.codemc.io/
+
+# Sidebar of docs.codemc.io.
+docs:
+  - title: Getting started
+    children:
+      - title: Welcome
+        url: /
+      - title: Usage Guidelines
+        url: /usage-guidelines/
+      - title: Services
+        url: /services/
+  - title: FAQ
+    children:
+      - title: Overview
+        url: /faq/
+      - title: Adding your project
+        url: /faq/adding-your-project/
+      - title: Non-Minecraft projects
+        url: /faq/non-mc-projects/
+      - title: Can't access folders
+        url: /faq/cannot-access-folders/
+      - title: Using the NMS repository
+        url: /faq/using-nms-repository/
+      - title: Building with JDK 8/17
+        url: /faq/build-jdk-8-project/
+  - title: Jenkins CI
+    children:
+      - title: Overview
+        url: /services/ci/
+      - title: Gradle job
+        url: /services/ci/setups/gradle-job/
+      - title: Maven job
+        url: /services/ci/setups/maven-job/
+  - title: Git integrations
+    children:
+      - title: Overview
+        url: /services/ci/integrations/
+      - title: GitHub
+        url: /services/ci/integrations/setup-github/
+      - title: GitLab
+        url: /services/ci/integrations/setup-gitlab/
+      - title: Gitea / Forgejo
+        url: /services/ci/integrations/setup-gitea/
+      - title: BitBucket
+        url: /services/ci/integrations/setup-bitbucket/
+  - title: Maven repository
+    children:
+      - title: Overview
+        url: /services/repository/
+      - title: Deploying
+        url: /services/repository/deploy/
