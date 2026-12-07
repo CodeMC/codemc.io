@@ -1,3 +1,11 @@
+---
+title: Usage Guidelines
+description: Our Guidelines on what we consider acceptable usage of our services.
+last_updated: 8. December 2026
+---
+
+*Last updated: {{ last_updated }}*
+
 # CodeMC Usage Guidelines
 
 By utilizing CodeMC's services, you agree to adhere to the following Usage Guidelines ("Guidelines"). Non-compliance with these guidelines may result in penalties, as outlined in the [Punishments](#punishments) section of this document.
