@@ -64,4 +64,4 @@ These guidelines are subject to change at any time. In the event of an update, w
 
 If these guidelines are updated, users will have a period of 7 days to opt out of the updated terms. To opt-out, users must cease using our services and notify staff immediately. Continued use of our services after 7 days constitutes acceptance of the updated guidelines.
 
-The date of the last update can be found at the bottom of this document.
+The date of the last update can be found at the top of this document.
