@@ -4,14 +4,15 @@ CodeMC hosts a public Maven repository at [repo.codemc.io](https://repo.codemc.i
 
 ## Using artifacts
 
-Anyone can download artifacts, no account needed. The `maven-public` repository includes the artifacts of every project:
+Anyone can download artifacts, no account needed:
 
 /// tab | :simple-apachemaven: pom.xml
 ```xml { title="pom.xml" }
+<!-- Replace {project} with the project name -->
 <repositories>
     <repository>
         <id>codemc</id>
-        <url>https://repo.codemc.io/repository/maven-public/</url>
+        <url>https://repo.codemc.io/repository/{project}/</url>
     </repository>
 </repositories>
 ```
@@ -20,11 +21,13 @@ Anyone can download artifacts, no account needed. The `maven-public` repository 
 /// tab | :simple-kotlin: build.gradle.kts
 ```kotlin { title="build.gradle.kts" }
 repositories {
-    maven("https://repo.codemc.io/repository/maven-public/")
+    // Replace {project} with the project name
+    maven("https://repo.codemc.io/repository/{project}/")
 }
 ```
 ///
 
+Older projects and project versions may only be accessible through the legacy `maven-public` repository.  
 Spigot/NMS artifacts are in a repository of their own: see [Using the NMS repository](../../faq/using-nms-repository.md).
 
 ## Deploying
