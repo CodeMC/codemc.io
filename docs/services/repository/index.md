@@ -1,6 +1,7 @@
 # Maven Repository
 
-CodeMC hosts a public Maven repository at [repo.codemc.io](https://repo.codemc.io), powered by [Reposilite](https://reposilite.com). Every project gets its own repository, `https://repo.codemc.io/repository/{username}/`, which its Jenkins jobs can deploy to, so that others can use the project in their own builds.
+CodeMC hosts a public Maven repository at [repo.codemc.io](https://repo.codemc.io), powered by [Reposilite](https://reposilite.com).  
+Every project gets its own repository, `https://repo.codemc.io/{username}/`, which its Jenkins jobs can deploy to, so that others can use the project in their own builds.
 
 ## Using artifacts
 
@@ -12,7 +13,7 @@ Anyone can download artifacts, no account needed:
 <repositories>
     <repository>
         <id>codemc</id>
-        <url>https://repo.codemc.io/repository/{project}/</url>
+        <url>https://repo.codemc.io/{project}/</url>
     </repository>
 </repositories>
 ```
@@ -22,7 +23,7 @@ Anyone can download artifacts, no account needed:
 ```kotlin { title="build.gradle.kts" }
 repositories {
     // Replace {project} with the project name
-    maven("https://repo.codemc.io/repository/{project}/")
+    maven("https://repo.codemc.io/{project}/")
 }
 ```
 ///
