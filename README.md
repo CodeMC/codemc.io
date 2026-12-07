@@ -2,8 +2,6 @@
 
 This is the repository for the CodeMC website, [codemc.io](https://codemc.io). The website is built using [Jekyll](https://jekyllrb.com/), a static site generator, with the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme. The website is hosted on Cloudflare Pages.
 
-The documentation, [docs.codemc.io](https://docs.codemc.io), lives in [CodeMC/Documentation](https://github.com/CodeMC/Documentation) (MkDocs). Its footer has the same links as this site's footer (`_includes/footer.html`): keep them in sync.
-
 ## Setup
 
 1. Install Ruby and RubyGems. You can download Ruby from [here](https://www.ruby-lang.org/en/downloads/). RubyGems is included in the Ruby installation.
