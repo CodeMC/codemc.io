@@ -1,0 +1,146 @@
+site_name: "CodeMC"
+site_description: "Free CI and Maven Repository hosting for the open-source community."
+site_url: "https://codemc.io"
+site_author: "CodeMC Team"
+
+repo_name: "CodeMC/codemc.io"
+repo_url: "https://github.com/CodeMC/codemc.io"
+
+nav:
+  - Welcome: index.md
+  - FAQ:
+    - "faq/index.md"
+    - "faq/adding-your-project.md"
+    - "faq/build-jdk-8-project.md"
+    - "faq/cannot-access-folders.md"
+    - "faq/non-mc-projects.md"
+    - "faq/using-nms-repository.md"
+  - Services:
+    - "services/index.md"
+    - Jenkins CI:
+      - "services/ci/index.md"
+      - Integrations:
+        - "services/ci/integrations/index.md"
+        - "services/ci/integrations/setup-bitbucket.md"
+        - "services/ci/integrations/setup-gitea.md"
+        - "services/ci/integrations/setup-github.md"
+        - "services/ci/integrations/setup-gitlab.md"
+      - Setups:
+        - "services/ci/setups/gradle-job.md"
+        - "services/ci/setups/maven-job.md"
+    - Maven Repository:
+      - "services/repository/index.md"
+      - "services/repository/deploy.md"
+  - Policies:
+    - Privacy Policy: "privacy.md"
+    - Cookie Policy: "cookies.md"
+    - Usage Guidelines: "usage-guidelines.md"
+
+theme:
+  name: "materialx"
+  custom_dir: "theme"
+  font: false
+  logo: "assets/img/codemc_logo.png"
+  favicon: "assets/img/codemc_logo.png"
+  palette:
+    scheme: "slate"
+    primary: "cyan"
+    accent: "blue"
+  features:
+    - "content.code.annotate"
+    - "content.tooltips"
+    - "navigation.sections"
+    - "navigation.indexes"
+  icon:
+    repo: "simple/github"
+    annotation: "material/plus-circle"
+  admonition:
+    note:
+      icon: "octicons/tag-16"
+    abstract:
+      icon: "octicons/checklist-16"
+    info:
+      icon: "octicons/info-16"
+    tip:
+      icon: "octicons/light-bulb-16"
+    success:
+      icon: "octicons/check-16"
+    question:
+      icon: "octicons/question-16"
+    warning:
+      icon: "octicons/alert-16"
+    failure:
+      icon: "octicons/x-circle-16"
+    danger:
+      icon: "octicons/zap-16"
+    bug:
+      icon: "octicons/bug-16"
+    example:
+      icon: "octicons/beaker-16"
+    quote:
+      icon: "octicons/quote-16"
+
+extra_css:
+  - "assets/stylesheets/styling.css"
+
+extra:
+  footer_links:
+    - title: "Discord"
+      icon: "simple/discord"
+      url: "https://discord.gg/AGcFMu6"
+    - title: "GitHub"
+      icon: "simple/github"
+      url: "https://github.com/CodeMC"
+
+plugins:
+  - git-revision-date-localized:
+      enabled: true
+      enable_creation_date: true
+  - redirects:
+      redirect_maps:
+        "jenkins/deploy.md": "services/repository/deploy.md"
+        "jenkins/github-integration.md": "services/ci/integrations/setup-github.md"
+        "jenkins/gradle.md": "services/ci/setups/gradle-job.md"
+        "jenkins/index.md": "services/index.md"
+        "jenkins/maven.md": "services/ci/setups/maven-job.md"
+        "services/nexus/deploy.md": "services/repository/deploy.md"
+        "services/nexus/index.md": "services/repository/index.md"
+  - macros:
+  - privacy:
+      assets: false
+      links_attr_map:
+        target: "_blank"
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - attr_list:
+  - pymdownx.superfences:
+  - pymdownx.magiclink:
+      repo_url_shortener: true
+      repo_url_shorthand: true
+      social_url_shorthand: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - "theme/.icons"
+  - pymdownx.blocks.admonition:
+      types:
+        - "note"
+        - "abstract"
+        - "info"
+        - "tip"
+        - "success"
+        - "question"
+        - "warning"
+        - "failure"
+        - "danger"
+        - "bug"
+        - "example"
+        - "quote"
+  - pymdownx.blocks.details:
+  - pymdownx.blocks.tab:
+      alternate_style: true
+  - pymdownx.blocks.html:

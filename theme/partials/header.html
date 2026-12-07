@@ -1,0 +1,27 @@
+{#-
+  Header in the style of the codemc.io navbar: logo and site name, the top-level sections of the
+  documentation, a link back to the website (extra.site_link) and, on small screens, the menu.
+  Based on Material's partials/header.html.
+-#}
+<header class="md-header md-header--shadow cm-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
+    <a href="{{ config.site_url | url }}" title="{{ config.site_name | e }}" class="md-header__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
+      {% include "partials/logo.html" %}
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      {% set icon = config.theme.icon.menu or "material/menu" %}
+      {% include ".icons/" ~ icon ~ ".svg" %}
+    </label>
+    <a class="cm-header__title" href="{{ config.site_url | url }}">{{ config.site_name }}</a>
+    <ul class="cm-header__nav">
+      {% for item in nav %}
+        {#- A section links to its first page (its index page). -#}
+        {% set ns = namespace(target=item) %}
+        {% for _ in range(3) %}
+          {% if not ns.target.url and ns.target.children %}{% set ns.target = ns.target.children | first %}{% endif %}
+        {% endfor %}
+        <li><a href="{{ ns.target.url | url }}"{% if item.active %} class="cm-header__link--active"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
