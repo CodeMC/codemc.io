@@ -6,6 +6,8 @@ last_updated: 6 December 2026
 
 *Last updated: {{ last_updated }}*
 
+# Cookie Policy
+
 **CodeMC uses no advertising, analytics or tracking cookies, and no third-party trackers.** The only
 cookies and browser storage our services use are strictly necessary for them to work, or remember
 choices you make. Under the EU ePrivacy rules (Art. 5(3) of Directive 2002/58/EC, implemented in
