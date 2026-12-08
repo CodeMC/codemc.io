@@ -1,3 +1,11 @@
+---
+title: Usage Guidelines
+description: Our Guidelines on what we consider acceptable usage of our services.
+last_updated: 8. December 2026
+---
+
+*Last updated: {{ last_updated }}*
+
 # CodeMC Usage Guidelines
 
 By utilizing CodeMC's services, you agree to adhere to the following Usage Guidelines ("Guidelines"). Non-compliance with these guidelines may result in penalties, as outlined in the [Punishments](#punishments) section of this document.
@@ -56,4 +64,4 @@ These guidelines are subject to change at any time. In the event of an update, w
 
 If these guidelines are updated, users will have a period of 7 days to opt out of the updated terms. To opt-out, users must cease using our services and notify staff immediately. Continued use of our services after 7 days constitutes acceptance of the updated guidelines.
 
-The date of the last update can be found at the bottom of this document.
+The date of the last update can be found at the top of this document.

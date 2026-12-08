@@ -6,6 +6,8 @@ last_updated: 6 December 2026
 
 *Last updated: {{ last_updated }}*
 
+# Privacy Policy
+
 This policy explains which personal data CodeMC processes when you use its services, why, for how
 long, and which rights you have. It is written to meet the information requirements of Articles 13
 and 14 of the EU General Data Protection Regulation (Regulation (EU) 2016/679, "GDPR").
